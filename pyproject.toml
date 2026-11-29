@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marriage-bot"
+version = "1.0.0"
+description = "A consent-first, per-server marriage bot for Yapin', built with PyYapper."
+requires-python = ">=3.10"
+dependencies = [
+    "pyyapper>=1.10.3,<2",
+]
+
+[tool.setuptools]
+packages = ["marriagebot"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100

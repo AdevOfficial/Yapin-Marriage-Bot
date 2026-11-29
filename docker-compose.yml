@@ -1,0 +1,14 @@
+services:
+  marriage-bot:
+    build: .
+    container_name: marriage-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      MARRIAGE_DB_PATH: /data/marriage.db
+    volumes:
+      - marriage-data:/data
+
+volumes:
+  marriage-data:
